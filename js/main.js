@@ -1,5 +1,5 @@
 const images = document.querySelectorAll('img')
-
+const btn = document.getElementById('btn')
 const observer = new IntersectionObserver((entries, observer) => {
     entries.forEach(entry => {
         if(entry.isIntersecting) {
@@ -15,5 +15,6 @@ const observer = new IntersectionObserver((entries, observer) => {
         }
     })
 })
-
+btn.addEventListener('click', () => {
 images.forEach(img => observer.observe(img))
+})
