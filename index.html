@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img {
+            display: block;
+            object-fit: cover;
+            width: 300px;
+            height: 300px;
+            filter: blur(10px);
+            opacity: 0.6;
+            transform: scale(1.05);
+
+
+            transition: filter 0.5s ease, opacity 0.5s ease, transform 0.5s ease;
+        }
+
+        img.loaded {
+            filter: blur(0);
+            opacity: 1;
+            transform: scale(1);
+        }
+    </style>
+</head>
+
+<body>
+    <img src="https://via.placeholder.com/100x100?text=loading" data-src="https://picsum.photos/id/237/400/400" alt="">
+    <img src="https://via.placeholder.com/100x100?text=loading" data-src="https://picsum.photos/id/238/400/400" alt="">
+    <img src="https://via.placeholder.com/100x100?text=loading" data-src="https://picsum.photos/id/239/400/400" alt="">
+    <img src="https://via.placeholder.com/100x100?text=loading" data-src="https://picsum.photos/id/240/400/400" alt="">
+    <img src="https://via.placeholder.com/100x100?text=loading" data-src="https://picsum.photos/id/241/400/400" alt="">
+    <img src="https://via.placeholder.com/100x100?text=loading" data-src="https://picsum.photos/id/242/400/400" alt="">
+    <script src="js/main.js" type="module"></script>
+</body>
+
+</html>
